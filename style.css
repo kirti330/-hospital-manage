@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+  padding: 20px;
+}
+h1, h2 {
+  text-align: center;
+}
+.menu a {
+  display: block;
+  background: #3498db;
+  color: white;
+  padding: 10px;
+  margin: 10px auto;
+  width: 200px;
+  text-align: center;
+  text-decoration: none;
+}
+input, select, button {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 200px;
+}
+button {
+  background: green;
+  color: white;
+  border: none;
+}
+ul {
+  list-style: none;
+}

@@ -1,0 +1,86 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Sharma",
+      "department": "Cardiology",
+      "available": "Yes"
+    },
+    {
+      "id": "2",
+      "name": "Dr. Verma",
+      "department": "Orthopedic",
+      "available": "Yes"
+    },
+    {
+      "id": "35ed",
+      "name": "",
+      "department": "",
+      "available": "No"
+    },
+    {
+      "id": "1cdf",
+      "name": "dr sharma ",
+      "department": "abc",
+      "available": "Yes"
+    },
+    {
+      "id": "0cd6",
+      "name": "xyz",
+      "department": "hgn",
+      "available": "Yes"
+    }
+  ],
+  "patients": [
+    {
+      "id": "a594",
+      "name": "kirti",
+      "age": "12",
+      "disease": "fever",
+      "contact": "8708808715"
+    },
+    {
+      "id": "32b1",
+      "name": "anjali ",
+      "age": "14",
+      "disease": "absd",
+      "contact": "8708807824"
+    },
+    {
+      "id": "aac5",
+      "name": "kd,",
+      "age": "12",
+      "disease": "d,md",
+      "contact": "212345667"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1e5c",
+      "patient": "",
+      "doctor": "",
+      "date": ""
+    },
+    {
+      "id": "bbb4",
+      "patient": "abd",
+      "doctor": "dr sharma",
+      "date": "2026-01-16"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "1",
+      "name": "Paracetamol",
+      "quantity": 100,
+      "price": 10
+    }
+  ],
+  "beds": [
+    {
+      "id": "1",
+      "total": 50,
+      "occupied": 0
+    }
+  ]
+}
