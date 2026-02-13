@@ -1,3 +1,6 @@
+let beds = JSON.parse(localStorage.getItem("beds")) || [];
+let doctors = JSON.parse(localStorage.getItem("doctors")) || [];
+let patients = JSON.parse(localStorage.getItem("patients")) || [];
 const url = "http://localhost:5000";
 function addDoctor() {
   fetch(url + "/doctors", {
